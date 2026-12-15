@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.unitorly/unitorly",
+  "title": "Unitorly",
+  "description": "Study record and plan for your AI tutor: levels, reviews and exam plans across chats.",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.unitorly.com/en",
+  "repository": {
+    "url": "https://github.com/silvanofeuz/unitorly-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://my.unitorly.com/apple-icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://my.unitorly.com/mcp"
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "unitorly": {
+      "type": "http",
+      "url": "https://my.unitorly.com/mcp"
+    }
+  }
+}
