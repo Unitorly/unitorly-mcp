@@ -25,7 +25,7 @@
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "blocks": {
             "type": "integer",
@@ -76,7 +76,7 @@
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "model": {
             "type": "string",
@@ -174,7 +174,7 @@
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "notes": {
             "type": "array",
@@ -216,13 +216,13 @@
     {
       "name": "unitorly_overview",
       "title": "Show subjects, competencies and their state",
-      "description": "Read the learner's subjects, topics and competencies with their current state (level and status in words, attempts, next review) and upcoming exams. Use it to answer \"where do I stand?\", to find competency ids for free practice, and before changing the structure. Archived subjects, topics and competencies are listed under \"archived\", with the ids to restore them. To study, even briefly, use unitorly_start instead (blocks: 1 for a short session). Unitorly plans one study day at a time from the learner's results and all exams; do not write a fixed multi-day schedule of your own. For the price and the learner's subscription state, use the \"account\" field of this tool's answer. Flashcards: a learning day ends at 4 a.m. local time, not at midnight. Account matters are not done by any tool: subscription and cancelling it, web app language, profiles, connected apps and deleting the account are on the learner's account page in the Unitorly web app, https://my.unitorly.com/account. There is no pause or holiday mode, and none is needed: after a break, Unitorly plans from the current state and puts overdue and exam material first. The same account works with Claude and ChatGPT and keeps one learning state; how to connect them is on https://my.unitorly.com/connect. Gemini only where Google allows custom connectors (at present personal accounts in the US, in English); its steps are on https://www.unitorly.com/setup. The web app runs in any browser, also on a phone, and needs an internet connection; on its own it shows the learning state and lets the learner study flashcards — tasks and teaching need a connected AI app. There is nothing beyond what is described here: no sharing with a teacher, parent or friend, no export, no import from the earlier Unitorly app (this is a new start; cards the learner still has as text can be added again), no pause mode, no offline use. If the learner asks for such a feature, say plainly that Unitorly does not have it (you can still help, e.g. write a summary for the teacher yourself); do not send them looking for it. Privacy policy, with what is stored: https://www.unitorly.com/privacy. Unitorly never sees the chat itself, only what these tools send. Other questions: admin@unitorly.com.",
+      "description": "Read the learner's subjects, topics and competencies with their current state (level and status in words, attempts, next review) and upcoming exams. Use it to answer \"where do I stand?\", to find competency ids for free practice, and before changing the structure. Archived subjects, topics and competencies are listed under \"archived\", with the ids to restore them. To study, even briefly, use unitorly_start instead (blocks: 1 for a short session). Unitorly plans one study day at a time from the learner's results and all exams; do not write a fixed multi-day schedule of your own. For the price and the learner's subscription state, use the \"account\" field of this tool's answer. Flashcards: a learning day ends at 4 a.m. local time, not at midnight. Account matters are not done by any tool: subscription and cancelling it, web app language, profiles, connected apps and deleting the account are on the learner's account page in the Unitorly web app, https://my.unitorly.com/account. There is no pause or holiday mode, and none is needed: after a break, Unitorly plans from the current state and puts overdue and exam material first. The same account works with Claude and ChatGPT and keeps one learning state; how to connect them is on https://my.unitorly.com/connect. The web app runs in any browser, also on a phone, and needs an internet connection; on its own it shows the learning state and lets the learner study flashcards — tasks and teaching need a connected AI app. There is nothing beyond what is described here: no sharing with a teacher, parent or friend, no export, no import from the earlier Unitorly app (this is a new start; cards the learner still has as text can be added again), no pause mode, no offline use. If the learner asks for such a feature, say plainly that Unitorly does not have it (you can still help, e.g. write a summary for the teacher yourself); do not send them looking for it. Privacy policy, with what is stored: https://www.unitorly.com/privacy. Unitorly never sees the chat itself, only what these tools send. Other questions: admin@unitorly.com.",
       "inputSchema": {
         "type": "object",
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "subject": {
             "type": "string",
@@ -249,7 +249,7 @@
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "subject": {
             "type": "object",
@@ -518,7 +518,7 @@
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "action": {
             "type": "string",
@@ -593,7 +593,7 @@
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "action": {
             "type": "string",
@@ -675,7 +675,7 @@
         "properties": {
           "profile": {
             "type": "string",
-            "description": "Profile name as the learner calls it (for example \"BMS\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
+            "description": "Profile name as the learner calls it (for example \"Biology\"); an id works too. Only needed when the account has more than one profile — reports and session ends find it from the competency ids."
           },
           "view": {
             "type": "string",
